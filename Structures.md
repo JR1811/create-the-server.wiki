@@ -14,8 +14,7 @@ In the Jigsaw Block, this is defined as `Name: ...` and `Target Name: ...`
 ## Structure groups
 
 The structure groups are used to randomly choose structure modules based on a specified chance.
-
-In the Jigsaw Block, this is defined with `Target Pool: ...`
+In the Jigsaw Block, use `Target Pool: ...` for that. If you want to add more groups, you will have to add new target pool `.json` files in `data/worldgen/template_pool`.
 
 #### Basic structures group
 
@@ -53,4 +52,4 @@ In the Jigsaw Block, this is defined with `Target Pool: ...`
 - `create-the-server:dsms/hall_deadly`
 - `create-the-server:dsms/vertical`
 
-Structure names are defined with the Structure Blocks.
+If you want to add more structure modules, add the `.nbt` files in `data/structures`.
