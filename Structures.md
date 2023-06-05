@@ -4,38 +4,39 @@ The System is based on structures which are categorized in different categories.
 
 ## Structure groups
 
-- generic (all modules)
+- `create-the-server:generic` (all modules)
 
 #### Basic structures group
 
-- rooms_end ("dead-end" modules)
-- rooms_trap (punishing or even deadly modules)
-- rooms_treasure (rewarding modules)
+- `create-the-server:rooms_end` ("dead-end" modules)
+- `create-the-server:rooms_trap` (punishing or even deadly modules)
+- `create-the-server:rooms_treasure` (rewarding modules)
 
 #### Excluding structures group
 
-- create-the-server:save (no trap modules)
-- create-the-server:no_treasure (no treasure modules)
-- create-the-server:no_end (no "dead-end" modules)
+- `create-the-server:save` (no trap modules)
+- `create-the-server:no_treasure` (no treasure modules)
+- `create-the-server:no_end` (no "dead-end" modules)
 
 ---
 
 # Available structure modules
 
-- create-the-server:center
-- create-the-server:turn_v1
-- create-the-server:turn_v2
-- create-the-server:iron_generic_v1
-- create-the-server:iron_generic_v2
-- create-the-server:iron_end
-- create-the-server:iron_trapped
-- create-the-server:copper_generic_v1
-- create-the-server:copper_generic_v2
-- create-the-server:copper_trapped
-- create-the-server:copper_trapped_end
-- create-the-server:hall_v1
-- create-the-server:hall_v2
-- create-the-server:hall_end
-- create-the-server:hall_long_v1
-- create-the-server:hall_long_v2
-- create-the-server:hall_deadly
+- `create-the-server:center`
+- `create-the-server:turn_v1`
+- `create-the-server:turn_v2`
+- `create-the-server:iron_generic_v1`
+- `create-the-server:iron_generic_v2`
+- `create-the-server:iron_end`
+- `create-the-server:iron_trapped`
+- `create-the-server:copper_generic_v1`
+- `create-the-server:copper_generic_v2`
+- `create-the-server:copper_trapped`
+- `create-the-server:copper_trapped_end`
+- `create-the-server:hall_v1`
+- `create-the-server:hall_v2`
+- `create-the-server:hall_end`
+- `create-the-server:hall_long_v1`
+- `create-the-server:hall_long_v2`
+- `create-the-server:hall_deadly`
+- `create-the-server:vertical`
