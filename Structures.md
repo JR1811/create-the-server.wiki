@@ -1,0 +1,38 @@
+# How the structures work
+
+The System is based on structures which are categorized in different categories. The following categories are used to have a pool of different possible generated modules
+
+- generic (all modules)
+
+## Basic structures group
+
+- rooms_end ("dead-end" modules)
+- rooms_trap (punishing or even deadly modules)
+- rooms_treasure (rewarding modules)
+
+## Excluding structures group
+
+- create-the-server:save (no trap rooms)
+- create-the-server:no_treasure (no treasure rooms)
+
+---
+
+# Available structures
+
+- create-the-server:center
+- create-the-server:turn_v1
+- create-the-server:turn_v2
+- create-the-server:iron_generic_v1
+- create-the-server:iron_generic_v2
+- create-the-server:iron_end
+- create-the-server:iron_trapped
+- create-the-server:copper_generic_v1
+- create-the-server:copper_generic_v2
+- create-the-server:copper_trapped
+- create-the-server:copper_trapped_end
+- create-the-server:hall_v1
+- create-the-server:hall_v2
+- create-the-server:hall_end
+- create-the-server:hall_long_v1
+- create-the-server:hall_long_v2
+- create-the-server:hall_deadly
