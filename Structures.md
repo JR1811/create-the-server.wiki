@@ -51,5 +51,6 @@ In the Jigsaw Block, use `Target Pool: ...`  using the implemented module groups
 - `create-the-server:dsms/hall_long_v2`
 - `create-the-server:dsms/hall_deadly`
 - `create-the-server:dsms/vertical`
+- `create-the-server:dsms/hall_spaner`
 
 If you want to add more structure modules, add the `.nbt` files in `data/structures`.
