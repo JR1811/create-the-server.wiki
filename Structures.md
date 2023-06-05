@@ -14,8 +14,9 @@ The System is based on structures which are categorized in different categories.
 
 #### Excluding structures group
 
-- create-the-server:save (no trap rooms)
-- create-the-server:no_treasure (no treasure rooms)
+- create-the-server:save (no trap modules)
+- create-the-server:no_treasure (no treasure modules)
+- create-the-server:no_end (no "dead-end" modules)
 
 ---
 
