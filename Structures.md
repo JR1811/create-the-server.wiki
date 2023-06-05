@@ -23,7 +23,7 @@ In the Jigsaw Block, use `Target Pool: ...`  using the implemented module groups
 - `create-the-server:dsms/rooms_trap` (punishing or even deadly modules)
 - `create-the-server:dsms/rooms_treasure` (rewarding modules)
 
-#### Excluding structures group
+#### Excluded structures group
 
 - `create-the-server:dsms/save` (no trap modules)
 - `create-the-server:dsms/no_treasure` (no treasure modules)
