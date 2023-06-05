@@ -34,23 +34,23 @@ In the Jigsaw Block, this is defined with `Target Pool: ...`
 
 # Available structure modules
 
-- `create-the-server:center`
-- `create-the-server:turn_v1`
-- `create-the-server:turn_v2`
-- `create-the-server:iron_generic_v1`
-- `create-the-server:iron_generic_v2`
-- `create-the-server:iron_end`
-- `create-the-server:iron_trapped`
-- `create-the-server:copper_generic_v1`
-- `create-the-server:copper_generic_v2`
-- `create-the-server:copper_trapped`
-- `create-the-server:copper_trapped_end`
-- `create-the-server:hall_v1`
-- `create-the-server:hall_v2`
-- `create-the-server:hall_end`
-- `create-the-server:hall_long_v1`
-- `create-the-server:hall_long_v2`
-- `create-the-server:hall_deadly`
-- `create-the-server:vertical`
+- `create-the-server:dsms/center`
+- `create-the-server:dsms/turn_v1`
+- `create-the-server:dsms/turn_v2`
+- `create-the-server:dsms/iron_generic_v1`
+- `create-the-server:dsms/iron_generic_v2`
+- `create-the-server:dsms/iron_end`
+- `create-the-server:dsms/iron_trapped`
+- `create-the-server:dsms/copper_generic_v1`
+- `create-the-server:dsms/copper_generic_v2`
+- `create-the-server:dsms/copper_trapped`
+- `create-the-server:dsms/copper_trapped_end`
+- `create-the-server:dsms/hall_v1`
+- `create-the-server:dsms/hall_v2`
+- `create-the-server:dsms/hall_end`
+- `create-the-server:dsms/hall_long_v1`
+- `create-the-server:dsms/hall_long_v2`
+- `create-the-server:dsms/hall_deadly`
+- `create-the-server:dsms/vertical`
 
 Structure names are defined with the Structure Blocks.
