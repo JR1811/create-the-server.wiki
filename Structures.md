@@ -19,7 +19,7 @@ The System is based on structures which are categorized in different categories.
 
 ---
 
-## Available structure modules
+# Available structure modules
 
 - create-the-server:center
 - create-the-server:turn_v1
