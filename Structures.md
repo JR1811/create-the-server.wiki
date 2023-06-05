@@ -8,8 +8,8 @@ For example, in the Deepslate Mineshaft (dsms) structure, there are modules conn
 
 In the Jigsaw Block, this is defined as `Name: ...` and `Target Name: ...`
 
-- create-the-server:short
-- create-the-server:long
+- `create-the-server:dsms/short`
+- `create-the-server:dsms/long`
 
 ## Structure groups
 
