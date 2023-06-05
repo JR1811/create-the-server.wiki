@@ -2,6 +2,15 @@
 
 The System is based on structures which are categorized in different categories. The following categories are used to have a pool of different possible generated modules
 
+## Connecting the structure modules
+
+For example in the Deepslate Mineshaft (dsms) structure, there are modules connected by different lengths of segments in the build. Short connecting sides are placed on long connecting sides and vice versa.
+
+In the Jigsaw Block this is defined as `Name: ...` and `Target Name: ...`
+
+- create-the-server:short
+- create-the-server:long
+
 ## Structure groups
 
 - `create-the-server:generic` (all modules)
