@@ -19,16 +19,16 @@ In the Jigsaw Block, this is defined with `Target Pool: ...`
 
 #### Basic structures group
 
-- `create-the-server:generic` (all modules)
-- `create-the-server:rooms_end` ("dead-end" modules)
-- `create-the-server:rooms_trap` (punishing or even deadly modules)
-- `create-the-server:rooms_treasure` (rewarding modules)
+- `create-the-server:dsms/generic` (all modules)
+- `create-the-server:dsms/rooms_end` ("dead-end" modules)
+- `create-the-server:dsms/rooms_trap` (punishing or even deadly modules)
+- `create-the-server:dsms/rooms_treasure` (rewarding modules)
 
 #### Excluding structures group
 
-- `create-the-server:save` (no trap modules)
-- `create-the-server:no_treasure` (no treasure modules)
-- `create-the-server:no_end` (no "dead-end" modules)
+- `create-the-server:dsms/save` (no trap modules)
+- `create-the-server:dsms/no_treasure` (no treasure modules)
+- `create-the-server:dsms/no_end` (no "dead-end" modules)
 
 ---
 
