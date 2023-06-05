@@ -1,5 +1,5 @@
-Home
+### [Home](https://github.com/JR1811/create-the-server/wiki)
 
-Structures 
+### [Structures](https://github.com/JR1811/create-the-server/wiki/Structures)
 
-Help
+### [Help](https://github.com/JR1811/create-the-server/wiki/Help)
