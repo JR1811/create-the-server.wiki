@@ -4,19 +4,22 @@ The System is based on structures which are categorized in different categories.
 
 ## Connecting the structure modules
 
-For example in the Deepslate Mineshaft (dsms) structure, there are modules connected by different lengths of segments in the build. Short connecting sides are placed on long connecting sides and vice versa.
+For example, in the Deepslate Mineshaft (dsms) structure, there are modules connected by different lengths of segments in the build. Short connecting sides are placed on long connecting sides and vice versa.
 
-In the Jigsaw Block this is defined as `Name: ...` and `Target Name: ...`
+In the Jigsaw Block, this is defined as `Name: ...` and `Target Name: ...`
 
 - create-the-server:short
 - create-the-server:long
 
 ## Structure groups
 
-- `create-the-server:generic` (all modules)
+The structure groups are used to randomly choose structure modules based on a specified chance.
+
+In the Jigsaw Block, this is defined with `Target Pool: ...`
 
 #### Basic structures group
 
+- `create-the-server:generic` (all modules)
 - `create-the-server:rooms_end` ("dead-end" modules)
 - `create-the-server:rooms_trap` (punishing or even deadly modules)
 - `create-the-server:rooms_treasure` (rewarding modules)
@@ -49,3 +52,5 @@ In the Jigsaw Block this is defined as `Name: ...` and `Target Name: ...`
 - `create-the-server:hall_long_v2`
 - `create-the-server:hall_deadly`
 - `create-the-server:vertical`
+
+Structure names are defined with the Structure Blocks.
