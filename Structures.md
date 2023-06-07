@@ -2,15 +2,6 @@
 
 The System is based on structures which are categorized in different topics. The following categories are used to have a pool of different possible generated modules
 
-## Connecting the structure modules
-
-For example, in the Deepslate Mineshaft (dsms) structure, there are modules connected by different lengths of segments in the build. Short connecting sides are placed on long connecting sides and vice versa.
-
-In the Jigsaw Block, this is defined as `Name: ...` and `Target Name: ...`
-
-- `create-the-server:dsms/short`
-- `create-the-server:dsms/long`
-
 ## Structure module groups
 
 Structure module groups are used to randomly choose structure modules based on a specified chance.
@@ -30,6 +21,15 @@ In the Jigsaw Block, use `Target Pool: ...`  using the implemented module groups
 - `create-the-server:dsms/no_end` (no "dead-end" modules)
 
 ---
+
+## Connecting the structure modules
+
+For example, in the Deepslate Mineshaft (dsms) structure, there are modules connected by different lengths of segments in the build. Short connecting sides are placed on long connecting sides and vice versa.
+
+In the Jigsaw Block, this is defined as `Name: ...` and `Target Name: ...`
+
+- `create-the-server:dsms/short`
+- `create-the-server:dsms/long`
 
 # Available structure modules
 
