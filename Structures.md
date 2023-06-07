@@ -56,5 +56,7 @@ In the Jigsaw Block, this is defined as `Name: ...` and `Target Name: ...`
 - `create-the-server:dsms/s_bend_v1`
 - `create-the-server:dsms/s_bend_v2`
 - `create-the-server:dsms/t_cross`
+- `create-the-server:dsms/turn_v3`
+- `create-the-server:dsms/turn_v4`
 
 If you want to add more structure modules, add the `.nbt` files in `data/structures`.
