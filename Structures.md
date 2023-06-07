@@ -1,6 +1,6 @@
 # How the structures work
 
-The System is based on structures which are categorized in different categories. The following categories are used to have a pool of different possible generated modules
+The System is based on structures which are categorized in different topics. The following categories are used to have a pool of different possible generated modules
 
 ## Connecting the structure modules
 
