@@ -1,1 +1,1 @@
-This datapack is made for the "[Create the Server](https://youtu.be/9iKEQBZtjH0)" Minecraft roleplay server.
+This datapack is made for the "[Create the Server](https://youtu.be/9iKEQBZtjH0)" Minecraft server.
